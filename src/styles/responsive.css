@@ -1,0 +1,3 @@
+@media(max-width:900px){.hero .wrap,.about,.two{grid-template-columns:1fr}.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.ar nav{display:none}.scene{height:360px}.ar section{padding:72px 0}}
+@media(max-width:540px){.g3,.g4,.steps{grid-template-columns:1fr}.logo b{font-size:1.6rem}}
+@media(prefers-reduced-motion:reduce){.ar *{transition:none!important}.card{opacity:1;transform:none}}

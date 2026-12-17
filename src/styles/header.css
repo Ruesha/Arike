@@ -1,0 +1,9 @@
+.ar header{position:fixed;top:0;left:0;right:0;z-index:50;padding:14px 0;background:rgba(255,255,255,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(123,1,76,.12)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:flex-end;gap:2px;text-decoration:none;color:var(--plum)}
+.logo svg{width:46px;height:30px;margin-bottom:6px}
+.logo b{font-family:var(--display);font-weight:500;font-size:2rem;letter-spacing:.12em;line-height:1}
+.logo small{display:block;font-size:.5rem;letter-spacing:.3em;margin-top:2px}
+.ar nav{display:flex;gap:26px;font-size:.8rem;letter-spacing:.08em}
+.ar nav a{text-decoration:none;color:var(--plum)}
+.ar nav a:hover{text-decoration:underline;text-underline-offset:6px}

@@ -1,0 +1,7 @@
+.p1{background:radial-gradient(circle,transparent 0 7px,var(--lilac) 8px 10px,transparent 11px 17px,var(--lilac) 18px 20px,transparent 21px) 0 0/42px 42px,var(--plum)}
+.p2{background:linear-gradient(45deg,rgba(226,169,240,.7) 25%,transparent 25% 75%,rgba(226,169,240,.7) 75%) 0 0/34px 34px,linear-gradient(45deg,rgba(226,169,240,.7) 25%,transparent 25% 75%,rgba(226,169,240,.7) 75%) 17px 17px/34px 34px,var(--deep)}
+.p3{background:repeating-radial-gradient(circle at 0 100%,var(--plum) 0 6px,transparent 6px 14px,var(--lilac) 14px 17px,transparent 17px 24px),#f6dffb}
+.p4{background:radial-gradient(circle,#fff 3px,transparent 4px) 0 0/24px 24px,radial-gradient(circle,var(--lilac) 3px,transparent 4px) 12px 12px/24px 24px,var(--plum)}
+.p5{background:repeating-linear-gradient(90deg,var(--plum) 0 10px,transparent 10px 16px,var(--lilac) 16px 22px,transparent 22px 30px),#fff0fc}
+.p6{background:conic-gradient(from 45deg at 50% 50%,var(--plum),var(--lilac),var(--plum),var(--deep),var(--plum)) 0 0/60px 60px}
+.band{height:34px;background:radial-gradient(circle,transparent 0 5px,var(--lilac) 6px 8px,transparent 9px) 0 0/26px 34px,var(--plum)}
